@@ -1,0 +1,13 @@
+scikit-image~=0.22.0
+dill~=0.3.8
+pandas~=2.1.4
+numpy~=1.26.4
+scikit-learn~=1.3.0
+scipy~=1.12.0
+matplotlib~=3.8.3
+tslearn~=0.6.3
+pyinform~=0.2.0
+tqdm~=4.67.1
+seaborn~=0.13.2
+python-dotenv~=1.0.1
+cutnorm~=0.1.10
